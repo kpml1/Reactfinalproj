@@ -1,0 +1,15 @@
+/* global css */
+header nav ul a{
+  color:black;
+  /* מוריד את הקו התחתי של הלינק */
+  text-decoration: none;
+  /* עושה ריווח בין הלינקים, ה0 מתייחס ללמעלה למטה
+  ה8 פיקסלים מתייחסים לימינה שמאל */
+  padding: 0 8px;
+  /* עושה את השינוי באנימציה של חצי שניה */
+  transition: 500ms;
+}
+
+header nav ul a:hover{
+  color:yellow;
+}
